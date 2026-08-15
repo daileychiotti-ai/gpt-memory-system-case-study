@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://daileychiotti-ai.github.io/gpt-memory-system-case-study/sitemap.xml

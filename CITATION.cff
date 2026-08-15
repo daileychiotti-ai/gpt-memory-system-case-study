@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If this case study informs your work, please cite it using this metadata."
+title: "I Built a Memory System for GPT, Then Deleted It"
+type: article
+authors:
+  - family-names: xiaobai
+version: 1.0.0
+date-released: 2026-08-15
+url: "https://daileychiotti-ai.github.io/gpt-memory-system-case-study/"
+repository-code: "https://github.com/daileychiotti-ai/gpt-memory-system-case-study"
+license: CC-BY-4.0
+abstract: >-
+  A bilingual personal case study of building and deleting a 5.53 GB local
+  memory system for GPT, focusing on retrieval versus participation,
+  knowledge iteration, memory timing, Skills, provenance, and product scope.
+keywords:
+  - artificial intelligence
+  - large language models
+  - long-term memory
+  - retrieval
+  - human-AI collaboration
+  - context engineering

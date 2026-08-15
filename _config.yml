@@ -1,0 +1,17 @@
+title: "I Built a Memory System for GPT, Then Deleted It"
+description: "A bilingual personal case study about GPT memory, retrieval, knowledge iteration, Skills, and product scope."
+url: "https://daileychiotti-ai.github.io"
+baseurl: "/gpt-memory-system-case-study"
+author: "xiaobai"
+lang: "en"
+timezone: "Asia/Shanghai"
+markdown: kramdown
+kramdown:
+  input: GFM
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+exclude:
+  - README.md
+  - LICENSE.md
+  - CITATION.cff

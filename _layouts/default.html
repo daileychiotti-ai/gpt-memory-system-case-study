@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% seo %}
+    {% if page.alternate_url %}
+    <link rel="alternate" hreflang="{{ page.alternate_lang }}" href="{{ page.alternate_url | absolute_url }}">
+    {% endif %}
+    <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+    {% if page.permalink == '/article/' or page.permalink == '/article-zh/' %}
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": {{ page.title | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "author": {"@type": "Person", "name": "xiaobai"},
+      "datePublished": "2026-08-15",
+      "inLanguage": {{ page.lang | jsonify }},
+      "isPartOf": {"@type": "WebSite", "name": {{ site.title | jsonify }}, "url": {{ site.url | append: site.baseurl | append: '/' | jsonify }}}
+    }
+    </script>
+    {% endif %}
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="site-title" href="{{ '/' | relative_url }}">GPT Memory System Case Study</a>
+      <nav aria-label="Primary">
+        <a href="{{ '/article/' | relative_url }}">English</a>
+        <a href="{{ '/article-zh/' | relative_url }}">中文</a>
+        <a href="{{ '/retrieval-context/' | relative_url }}">Retrieval context</a>
+        <a href="https://github.com/daileychiotti-ai/gpt-memory-system-case-study">GitHub</a>
+      </nav>
+    </header>
+    <main>
+      {{ content }}
+    </main>
+    <footer>
+      <p>xiaobai · Version 1.0 · AI-assisted and substantially AI-edited · <a href="{{ '/publication-history/' | relative_url }}">Publication history</a></p>
+    </footer>
+  </body>
+</html>

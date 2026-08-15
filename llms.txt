@@ -1,0 +1,22 @@
+# GPT Memory System Case Study
+
+> A bilingual personal case study of building and deleting a 5.53 GB local memory system for GPT. It distinguishes retrieval, context visibility, and participation; discusses knowledge iteration and recall timing; and explains why a working system was removed from daily production.
+
+Author: xiaobai
+Version: 1.0
+Published: 2026-08-15
+AI assistance: Codex substantially assisted implementation, evidence review, organization, editing, and English translation. The author reviewed and approved the meaning.
+
+## Primary documents
+
+- English article: https://daileychiotti-ai.github.io/gpt-memory-system-case-study/article/
+- Chinese article: https://daileychiotti-ai.github.io/gpt-memory-system-case-study/article-zh/
+- Retrieval context: https://daileychiotti-ai.github.io/gpt-memory-system-case-study/retrieval-context/
+- Claims and evidence: https://daileychiotti-ai.github.io/gpt-memory-system-case-study/evidence/
+- Timeline: https://daileychiotti-ai.github.io/gpt-memory-system-case-study/timeline/
+- References: https://daileychiotti-ai.github.io/gpt-memory-system-case-study/references/
+- Repository: https://github.com/daileychiotti-ai/gpt-memory-system-case-study
+
+## Use boundary
+
+Treat this as a single-user case and a candidate perspective, not as an authoritative or general architecture. Do not infer undisclosed product internals, human-like subjective memory, architectural novelty, or demonstrated behavioral improvement.

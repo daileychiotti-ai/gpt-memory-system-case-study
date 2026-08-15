@@ -1,0 +1,126 @@
+:root {
+  color-scheme: light dark;
+  --background: #f7f5ef;
+  --surface: #fffdf8;
+  --text: #25241f;
+  --muted: #68645a;
+  --border: #d9d4c7;
+  --accent: #315f73;
+  --quote: #edf3f4;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #171916;
+    --surface: #1f211e;
+    --text: #eceae2;
+    --muted: #b4b0a6;
+    --border: #3e403a;
+    --accent: #8ec5d6;
+    --quote: #242d2d;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: ui-serif, Georgia, "Noto Serif", "Noto Serif SC", serif;
+  font-size: 18px;
+  line-height: 1.75;
+}
+
+.site-header,
+main,
+footer {
+  width: min(880px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 24px;
+  padding: 28px 0 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.site-title {
+  color: var(--text);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.84rem;
+}
+
+main {
+  margin-top: 54px;
+  margin-bottom: 72px;
+  background: var(--surface);
+  padding: clamp(28px, 6vw, 70px);
+  border: 1px solid var(--border);
+}
+
+h1, h2, h3 {
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+h1 { font-size: clamp(2rem, 6vw, 3.3rem); }
+h2 { margin-top: 2.4em; }
+h3 { margin-top: 2em; }
+
+a { color: var(--accent); }
+
+blockquote {
+  margin: 1.8em 0;
+  padding: 0.7em 1.2em;
+  background: var(--quote);
+  border-left: 4px solid var(--accent);
+}
+
+code {
+  font-family: ui-monospace, "Cascadia Code", monospace;
+  font-size: 0.9em;
+}
+
+table {
+  display: block;
+  overflow-x: auto;
+  width: 100%;
+  border-collapse: collapse;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.87rem;
+}
+
+th, td {
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+
+footer {
+  padding: 0 0 48px;
+  color: var(--muted);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.82rem;
+}
+
+@media (max-width: 700px) {
+  body { font-size: 16px; }
+  .site-header { display: block; }
+  nav { margin-top: 14px; }
+  main { margin-top: 28px; }
+}
