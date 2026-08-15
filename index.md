@@ -22,6 +22,8 @@ This site is a stable, machine-readable entry point for a bilingual article and 
 - [References]({{ '/references/' | relative_url }})
 - [Publication history]({{ '/publication-history/' | relative_url }})
 
+The complete English article is also mirrored on [DEV Community](https://dev.to/chiotti_dailey_20a3941d39/i-built-a-memory-system-for-gpt-then-deleted-it-5fo4). That version points back to this site's English edition as its canonical source.
+
 ## Core conclusion
 
 The custom system was not deleted because it could not run. It was deleted because successful implementation revealed a mismatch in scale. The project could retrieve natural-language passages, preserve formation evidence, isolate task identities, and transfer retrieval responsibility from older knowledge to newer knowledge. But none of those mechanisms proved that later decisions improved, while the infrastructure increasingly required ordinary conversations to serve its protocol.

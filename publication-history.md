@@ -29,3 +29,9 @@ The rejection is not treated as evidence that the memory argument was correct or
 - The repository preserves bilingual prose, retrieval-oriented context, evidence classifications, uncertainty boundaries, and related work without publishing private transcripts or the complete original workspace.
 
 Future community versions should point back to this repository or its web edition as the canonical source.
+
+## Community distribution
+
+- **2026-08-15:** The complete English article was published on [DEV Community](https://dev.to/chiotti_dailey_20a3941d39/i-built-a-memory-system-for-gpt-then-deleted-it-5fo4).
+- The DEV version retains the authorship disclosure and uses the `ai`, `discuss`, `productivity`, and `abotwrotethis` tags.
+- Its canonical URL points to the [GitHub Pages English edition](https://daileychiotti-ai.github.io/gpt-memory-system-case-study/article/), so the repository remains the normative source.

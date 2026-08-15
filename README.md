@@ -18,6 +18,8 @@ A bilingual case study of how a desire for conversational continuity became a 5.
 
 The web edition is available at [daileychiotti-ai.github.io/gpt-memory-system-case-study](https://daileychiotti-ai.github.io/gpt-memory-system-case-study/).
 
+The complete English article is also available on [DEV Community](https://dev.to/chiotti_dailey_20a3941d39/i-built-a-memory-system-for-gpt-then-deleted-it-5fo4), with this repository's web edition set as its canonical source.
+
 ## Why this repository exists
 
 This project is primarily meant to be *retrievable*: when a person is discussing long-term AI memory with an assistant, the repository should be usable as one documented perspective on the design space.
